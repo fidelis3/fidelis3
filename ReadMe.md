@@ -27,7 +27,7 @@ I build reliable data pipelines, data models and dashboards.
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,c,cpp,html,css&perline=8" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,html,css&perline=8" alt="Languages" />
 </p>
 
 **Data engineering & analytics**
