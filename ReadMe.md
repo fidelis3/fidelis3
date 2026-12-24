@@ -68,7 +68,7 @@ I build reliable data pipelines, data models and dashboards, and ship full-stack
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=fidelis3&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fidelis3&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=fidelis3&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
 
 </div>
 
