@@ -4,7 +4,7 @@
 
 **Final-year Computer Science student at Multimedia University of Kenya** · Nairobi 🇰🇪
 
-I build reliable data pipelines, data models and dashboards.
+I build reliable data pipelines, data models and dashboards, and ship full-stack web apps.
 
 <a href="mailto:bahatifidelis2004@gmail.com"><img src="https://img.shields.io/badge/Email-bahatifidelis2004%40gmail.com-E88CC4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -18,21 +18,24 @@ I build reliable data pipelines, data models and dashboards.
 - 📊 Turning raw data into **Power BI** and **Looker Studio** dashboards
 - 🌐 Building web apps with **Next.js, NestJS and MongoDB**
 - 🌱 Currently learning **machine learning and credit-risk analytics**
-
+- 🇩🇪 Speaks English and German (B1)
 
 ---
 
-### 🛠️ Tech stack
+<h3 align="center">🛠️ Tech stack</h3>
+
+<div align="center">
+
 
 **Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,html,css&perline=8" alt="Languages" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,c,cpp,html,css&perline=8" alt="Languages" />
 </p>
 
 **Data engineering & analytics**
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=kafka,postgres,mysql,mongodb&perline=8" alt="Data tools" />
   <br/>
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" />
@@ -45,15 +48,17 @@ I build reliable data pipelines, data models and dashboards.
 
 **Web development**
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,tailwind&perline=8" alt="Web tools" />
 </p>
 
 **Tools**
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,vscode&perline=8" alt="Tools" />
 </p>
+
+</div>
 
 ---
 
