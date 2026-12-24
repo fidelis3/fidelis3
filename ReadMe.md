@@ -17,8 +17,7 @@ I build reliable data pipelines, data models and dashboards, and ship full-stack
 - 🔭 Building data pipelines with **Kafka, Snowflake, dbt and Airflow**
 - 📊 Turning raw data into **Power BI** and **Looker Studio** dashboards
 - 🌐 Building web apps with **Next.js, NestJS and MongoDB**
-- 🌱 Currently learning **machine learning and credit-risk analytics**
-- 🇩🇪 Speaks English and German (B1)
+- 🇩🇪 Speaks English and some German 
 
 ---
 
