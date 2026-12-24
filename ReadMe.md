@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=E88CC4&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Fidelis+%F0%9F%91%8B;Data+Engineer+%7C+Data+Analyst;Full-Stack+Developer;I+build+pipelines+you+can+trust" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=E88CC4&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Fidelis+%F0%9F%91%8B;Data+Engineer+%7C+Data+Analyst;Front-End+Developer" alt="Typing intro" />
 
 **Final-year Computer Science student at Multimedia University of Kenya** · Nairobi 🇰🇪
 
