@@ -76,7 +76,7 @@ I build reliable data pipelines, data models and dashboards, and ship full-stack
 
 <div align="center">
 
-💬 **Open to data engineering, data analyst and software engineering internships and junior roles.**
+💬 **Open to data engineering, data analyst and software engineering roles.**
 
 <img src="https://komarev.com/ghpvc/?username=fidelis3&color=E88CC4&style=flat-square" alt="Profile views" />
 
